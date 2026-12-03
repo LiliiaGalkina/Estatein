@@ -1,0 +1,16 @@
+//переменные
+$mainBackgroundColor: #1A1A1A;
+$whiteColor: #FFFFFF;
+$buttonBackgroundBlue: #703BF7;
+$menuBackgroundColor: #141414;
+$menuBorderColor: #262626;
+
+
+//миксины
+
+@mixin title ($fontSize: 4.8rem){
+    font-size: $fontSize;
+    line-height: 1.5;
+    font-weight: 600;
+    color: $whiteColor;
+}

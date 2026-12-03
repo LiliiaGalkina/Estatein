@@ -1,0 +1,20 @@
+import Logo from "../Logo/Logo";
+import Menu from "../Menu/Menu";
+import Button from "../Button/Button";
+import style from "./navigation.module.scss";
+
+const Navigation = () => {
+  return (
+    <div className={style.navigation}>
+      <div className="container">
+        <div className={style.navigationItems}>
+          <Logo />
+          <Menu />
+          <Button buttonText="Contact Us" />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Navigation;

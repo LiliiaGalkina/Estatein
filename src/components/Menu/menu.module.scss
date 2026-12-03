@@ -1,0 +1,20 @@
+.list {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.menuItem {
+    padding: 1.7rem 2.4rem;
+    border-radius: 1rem;
+    border: 0.1rem solid $mainBackgroundColor;
+    transition: background-color 0.5s ease-in-out, border-color 0.5s ease;
+     &:hover {
+        background-color: $menuBackgroundColor;
+        border-color: $menuBorderColor;
+    }
+}
+
+.menuLink {
+    color: $whiteColor;
+}

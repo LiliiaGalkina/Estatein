@@ -1,0 +1,11 @@
+.button {
+    padding: 1.6rem 2.4rem;
+    background-color: $menuBackgroundColor;
+    color: $whiteColor;
+    border: 0.1rem solid $menuBorderColor;
+    border-radius: 0.1rem;
+    transition: box-shadow 0.5s ease;
+    &:hover {
+        box-shadow: 0 0 1rem $whiteColor;
+    }
+}
