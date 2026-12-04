@@ -1,20 +1,104 @@
 .list {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .menuItem {
-    padding: 1.7rem 2.4rem;
-    border-radius: 1rem;
-    border: 0.1rem solid $mainBackgroundColor;
-    transition: background-color 0.5s ease-in-out, border-color 0.5s ease;
-     &:hover {
-        background-color: $menuBackgroundColor;
-        border-color: $menuBorderColor;
-    }
+  padding: 1.7rem 2.4rem;
+  border-radius: 1rem;
+  border: 0.1rem solid $mainBackgroundColor;
+  transition:
+    background-color 0.5s ease-in-out,
+    border-color 0.5s ease;
+  &:hover {
+    background-color: $menuBackgroundColor;
+    border-color: $menuBorderColor;
+  }
 }
 
 .menuLink {
+  color: $whiteColor;
+}
+
+@media (max-width: 1024px) {
+  .menuItem {
+    padding: 1.2rem 1.8rem;
+  }
+  .menuLink {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .list {
+    display: none;
+  }
+
+  .listactive {
+    position: absolute;
+    z-index: 7;
+    top: 0;
+    left: -3rem;
+    display: block;
+    overflow: auto;
+    background-color: $mainBackgroundColor;
+    width: calc(100vw + 3rem);
+    height: 100vh;
+    padding-top: 10rem;
+    text-align: center;
+    transition: all 1s ease;
+  }
+
+  .menuItem {
+    &:not(:last-child) {
+      margin-right: 0;
+      margin-bottom: 4rem;
+    }
+  }
+
+  .menuLink {
+    font-size: 3rem;
     color: $whiteColor;
+  }
+
+  .burger {
+    @include burger();
+
+    &::before,
+    &::after {
+      background-color: $whiteColor;
+    }
+    &::before {
+      top: 0;
+    }
+    &::after {
+      bottom: 0;
+    }
+  }
+
+  .burgeractive {
+    @include burger();
+    z-index: 8;
+    span {
+        width: 0;
+      background-color: $mainBackgroundColor;
+    }
+    &::before {
+      background-color: $whiteColor;
+      transform: rotate(45deg);
+    }
+    &::after {
+      width: 100%;
+      background-color: $whiteColor;
+      transform: rotate(-45deg);
+    }
+  }
+}
+
+@media (max-width: 360px) {
+    .burger,
+    .burgeractive {
+        right: 1rem;
+    }
 }

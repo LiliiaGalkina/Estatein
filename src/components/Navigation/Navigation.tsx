@@ -10,7 +10,7 @@ const Navigation = () => {
         <div className={style.navigationItems}>
           <Logo />
           <Menu />
-          <Button buttonText="Contact Us" />
+          <Button buttonText="Contact Us" classDop="headerButton"/>
         </div>
       </div>
     </div>

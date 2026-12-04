@@ -15,3 +15,21 @@
 .logoText {
     @include title(2.8rem);
 }
+
+@media (max-width: 1024px) {
+    .logoImg {
+        max-width: 3.6rem;
+    }
+    .logoText {
+        @include title(2.4rem);
+    }
+}
+
+@media (max-width: 480px) {
+    .logoImg {
+        max-width: 2.8rem;
+    }
+    .logoText {
+        @include title(2rem);
+    }
+}

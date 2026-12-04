@@ -18,3 +18,16 @@
         opacity: 0.8;
     }
 }
+
+@media (max-width: 480px) {
+    .banner,
+    .bannerLink {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .banner {
+        flex-direction: column;
+    }
+}
