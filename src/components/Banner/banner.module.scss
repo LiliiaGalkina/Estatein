@@ -1,33 +1,36 @@
 .banner {
-    padding: 1.8rem 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    background: url("../images/header-banner-fon.png");
-    background-size: cover;
-    background-repeat: no-repeat;
-    color: $whiteColor;
+  padding: 1.8rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background: url("../images/header-banner-fon.png") center/cover no-repeat;
+  color: $whiteColor;
 }
 
 .bannerLink {
-    color: inherit;
-    text-decoration: underline;
-    transition: opacity 0.5s ease;
-    &:hover {
-        opacity: 0.8;
-    }
+  color: inherit;
+  text-decoration: underline;
+  transition: opacity 0.5s ease;
+  &:hover,
+  &:focus {
+    opacity: 0.8;
+  }
+
+  &:active {
+    opacity: 0.6;
+  }
 }
 
 @media (max-width: 480px) {
-    .banner,
-    .bannerLink {
-        font-size: 1.2rem;
-    }
+  .banner,
+  .bannerLink {
+    font-size: 1.2rem;
+  }
 }
 
 @media (max-width: 350px) {
-    .banner {
-        flex-direction: column;
-    }
+  .banner {
+    flex-direction: column;
+  }
 }
