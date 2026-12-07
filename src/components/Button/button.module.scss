@@ -5,17 +5,15 @@
   color: $whiteColor;
   border: 0.1rem solid $menuBorderColor;
   border-radius: 0.1rem;
-  transition: box-shadow 0.5s ease;
+  transition:
+    box-shadow 0.5s ease,
+    transform 0.3s ease;
   &:hover {
-    transition:
-      box-shadow 0.5s ease,
-      transform 0.3s ease;
+    box-shadow: 0 0 1rem $whiteColor;
   }
   &:focus {
-    outline: none;
     box-shadow: 0 0 1rem rgba($whiteColor, 0.8);
   }
-
   &:active {
     transform: translateY(0.1rem);
   }
